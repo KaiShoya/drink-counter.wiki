@@ -25,7 +25,6 @@ gitGraph
 1. releaseブランチへPRを作成する（prefixは「ブランチ命名規則とバージョン更新規則」を参照）
     1. PR名: `{prefix}: 修正内容の概要`
     1. Description: `fix {issue番号}` + 修正内容の詳細
-    1. releaseラベルを付ける（`release:magor` `release:minor` `release:patch`）
 1. releaseブランチからmainブランチへPRを作成する
     1. PR名: `release: v0.0.0`
     1. Description: `fix {issue番号}` + 修正内容の詳細（修正した機能分）
